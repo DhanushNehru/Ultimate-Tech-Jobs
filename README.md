@@ -105,6 +105,7 @@ Contributors: Thanks to everyone who has added resources and improved this list.
 - [Foundit](https://www.foundit.in/)
 - [RoleWeek](https://roleweek.com/) - Developer and tech jobs in the US and Canada posted in the last 7 days, read from employers' own careers pages. Free, no account.
 - [EuroJobs.ai](https://eurojobs.ai) - IT jobs in the EU, UK and Switzerland read hourly from employers' own job boards, with visa sponsorship, relocation and remote filters. Free to search.
+- [OpenRadar](https://openradar.fun) - Free aggregated feed of tech vacancies and freelance gigs collected from Telegram channels and 80+ ATS job boards (Greenhouse, Lever, Ashby, Workday), deduplicated and live; public REST API, RSS and MCP, no account needed.
 
 ## Remote job sites
 
