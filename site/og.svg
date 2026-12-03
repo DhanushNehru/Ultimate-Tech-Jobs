@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#faf8f4"/>
+  <rect x="80" y="150" width="88" height="6" fill="#b4441c"/>
+  <text x="80" y="272" font-family="Georgia, 'Times New Roman', serif" font-size="88" font-weight="700" fill="#1d1b18" letter-spacing="-1">Ultimate Tech Jobs</text>
+  <text x="80" y="352" font-family="system-ui, 'Segoe UI', Roboto, sans-serif" font-size="32" fill="#6b665e">Job boards, freelance marketplaces and channels for tech roles.</text>
+  <text x="80" y="500" font-family="system-ui, 'Segoe UI', Roboto, sans-serif" font-size="24" fill="#6b665e">github.com/DhanushNehru/Ultimate-Tech-Jobs</text>
+  <rect x="80" y="440" width="1040" height="1" fill="#e4dfd5"/>
+</svg>
