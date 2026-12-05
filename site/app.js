@@ -23,6 +23,7 @@
   }
 
   const host = (u) => new URL(u).hostname.replace(/^www\./, '');
+  const isNew = (d) => Boolean(d) && Date.now() - Date.parse(d) <= 30 * 864e5;
 
   function el(tag, props, kids) {
     const n = document.createElement(tag);
@@ -58,7 +59,8 @@
       const ul = el('ul');
       items.forEach((i) => {
         const a = el('a', { href: i.url, textContent: i.name, target: '_blank', rel: 'noopener noreferrer' });
-        const li = el('li', {}, [a, el('span', { className: 'host', textContent: host(i.url) })]);
+        const kids = [a, ...(isNew(i.added) ? [el('span', { className: 'new', textContent: 'new', title: 'Added ' + i.added.slice(0, 10) })] : []), el('span', { className: 'host', textContent: host(i.url) })];
+        const li = el('li', {}, kids);
         if (i.note) li.append(el('p', { textContent: i.note }));
         ul.append(li);
       });

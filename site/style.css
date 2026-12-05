@@ -21,6 +21,7 @@ li{padding:9px 0;border-bottom:1px solid var(--line)}
 li a{color:var(--accent);font-weight:600;text-decoration:none}
 li a:hover{text-decoration:underline}
 li .host{color:var(--muted);font-size:.82rem;margin-left:8px}
+li .new{display:inline-block;margin-left:7px;padding:0 6px;border-radius:999px;background:var(--chip);border:1px solid var(--line);color:var(--accent);font-size:.72rem;font-weight:600;line-height:1.5;vertical-align:middle}
 li p{margin:2px 0 0;color:var(--muted);font-size:.93rem}
 .empty{padding:40px 0;color:var(--muted)}
 .foot{padding:36px 20px 60px;color:var(--muted);font-size:.9rem}
