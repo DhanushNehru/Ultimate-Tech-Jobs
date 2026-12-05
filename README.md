@@ -139,6 +139,7 @@ Contributors: Thanks to everyone who has added resources and improved this list.
 - [Jobs Every Hour](https://jobseveryhour.com/remote/) - Remote jobs read every hour from employers' own career pages (Greenhouse, Lever, Workday and others), with closed jobs removed. Free, no account.
 - [Remote Roles](https://remoteroles.so) - Remote-only jobs in every field, including software, data, AI, product and security, with pay shown up front. Free, no account.
 - [JobsInCrypto](https://jobsincrypto.net) - 1,000+ manually checked crypto and web3 jobs, plus a talent pool: create an anonymous profile and companies message you first. Free.
+- [Remotified](https://remotified.co) - Remote jobs, tech roles included, that say first whether you can apply from your country, and who says so.
 
 ## Internship and early career job sites
 
