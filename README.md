@@ -144,6 +144,7 @@ Contributors: Thanks to everyone who has added resources and improved this list.
 ## Internship and early career job sites
 
 - [Hanzilla Jobs](https://jobs.hanzilla.co/categories/software-engineering/) - Canada-focused student and recent-grad tech roles, including internships, co-ops, new-grad, junior, software engineering, and data/ML jobs.
+- [internradar](https://internradar.eu/) - Tech internships and graduate roles across Europe, with hiring steps per company and, where known, when you can reapply after a rejection.
 
 ## Freelance job sites
 
