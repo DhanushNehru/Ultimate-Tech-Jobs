@@ -88,6 +88,7 @@ Contributors: Thanks to everyone who has added resources and improved this list.
 - [Hired](https://hired.com/)
 - [Hiring Tempo](https://www.hiringtempo.com/) - New jobs from 900+ US tech companies' own careers pages, with a hiring trend chart for each company and an email when a company you follow posts. Closed jobs come down daily. Free to search.
 - [Hirist](https://www.hirist.com/)
+- [JobRoc](https://jobroc.com/) - Over a million open jobs, tech included, read from 30,000 employers' own careers pages and shown on a world map by country and city, with remote filter. Free, no account needed to search.
 - [JobsforHer](https://www.jobsforher.com/)
 - [Jobsora](https://www.jobsora.com/)
 - [Linkedin](http://linkedIn.com)
