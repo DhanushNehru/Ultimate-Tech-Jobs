@@ -65,6 +65,72 @@ Contributors: Thanks to everyone who has added resources and improved this list.
 - [AI leadership job sites](#ai-leadership-job-sites)
 - [Python job sites](#python-specific-job-sites)
 - [HTML and CSS job sites](#Html-and-Css-Job-Sites)
+
+A list of job-related sites for people in tech.
+
+## Introduction
+
+Ultimate-Tech-Jobs is a curated list of job boards, marketplaces, and channels focused on technology roles. It's designed to help beginners and experienced tech professionals find opportunities across full-time, remote, freelance, and specialty platforms.
+
+Whether you're applying for your first developer job, switching careers, or hunting remote/freelance work, this list groups reliable resources so you can browse efficiently.
+
+## How to use this list
+
+- Browse by category (e.g., Remote, Freelance, Python) to quickly find sites relevant to your skillset or job type.
+- Start with the "Famous Job Sites" or "Remote Job Sites" sections if you're unsure where to begin.
+- Each link points to an external job board; read roles carefully for location, visa, and seniority requirements.
+- Use your browser's find (Ctrl+F or Cmd+F) to search for specific technologies, locations, or platforms.
+
+## Contributing / Submit a resource
+
+We welcome contributions. Before opening a PR, please:
+
+1. Check for duplicates using the repo search.
+2. Ensure the resource is relevant to tech jobs (full-time, part-time, freelance, internships, or channels announcing tech roles).
+3. Prefer stable sources (official job boards, well-known aggregators, community-maintained lists).
+
+Suggested PR format (in the list where it belongs):
+
+```
+- [Site Name](https://example.com) - short one-line note: what it is / who it's for
+```
+
+Examples of acceptable additions:
+
+- A niche job board for a language or framework (e.g., "Rust Jobs")
+- A reputable Telegram/Discord channel that regularly posts tech openings
+
+Not a good fit:
+
+- Single one-off job postings (these are transient)
+- Low-quality link farms or spammy marketplaces
+
+Please see `CONTRIBUTING.md` and the `CODE-OF-CONDUCT.md` before contributing: [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Tech-Jobs/blob/main/CONTRIBUTING.md), [CODE-OF-CONDUCT](https://github.com/DhanushNehru/Ultimate-Tech-Jobs/blob/main/CODE-OF-CONDUCT.md).
+
+## Acknowledgements & maintainers
+
+Maintainer: Dhanush N (original repository owner)
+
+If you'd like to help maintain or curate this list, open an issue or a PR and mention the area you'd like to own (e.g., "Remote jobs curator", "Telegram channels").
+
+Contributors: Thanks to everyone who has added resources and improved this list.
+
+## Table of contents
+
+[**Ultimate-Tech-Jobs**](#Ultimate-Tech-Jobs)
+
+- [Introduction](#introduction)
+- [How to use this list](#how-to-use-this-list)
+- [Contributing / Submit a resource](#contributing--submit-a-resource)
+- [Acknowledgements & maintainers](#acknowledgements--maintainers)
+- [Status / Last updated](#status--last-updated)
+- [Famous job sites](#Famous-Job-Sites)
+- [Remote job sites](#Remote-Job-Sites)
+- [Internship and early career job sites](#internship-and-early-career-job-sites)
+- [Freelance job sites](#Freelance-Job-Sites)
+- [AI leadership job sites](#ai-leadership-job-sites)
+- [Python job sites](#python-specific-job-sites)
+- [HTML and CSS job sites](#Html-and-Css-Job-Sites)
 - [JavaScript job sites](#javascript-job-sites)
 - [Mobile app development job sites](#Mobile-App-Development-Job-Sites)
 - [Laravel job sites](#Laravel-Job-Sites)
@@ -72,6 +138,7 @@ Contributors: Thanks to everyone who has added resources and improved this list.
 
 ## Famous job sites
 
+- [CareerBoom](https://careerboom.ai) - AI job search platform with resume and cover letter builders, job matching, and auto-apply.
 - [Authentic Jobs](https://authenticjobs.com)
 - [Career Build](https://www.careerbuilder.com)
 - [CutShort](https://www.cutshort.com/)
@@ -140,7 +207,6 @@ Contributors: Thanks to everyone who has added resources and improved this list.
 - [Remote Roles](https://remoteroles.so) - Remote-only jobs in every field, including software, data, AI, product and security, with pay shown up front. Free, no account.
 - [JobsInCrypto](https://jobsincrypto.net) - 1,000+ manually checked crypto and web3 jobs, plus a talent pool: create an anonymous profile and companies message you first. Free.
 - [Remotified](https://remotified.co) - Remote jobs, tech roles included, that say first whether you can apply from your country, and who says so.
-- [CareerBoom](https://careerboom.ai) - AI job search platform with resume and cover letter builders, job matching, and auto-apply.
 
 ## Internship and early career job sites
 
