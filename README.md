@@ -110,37 +110,37 @@ Contributors: Thanks to everyone who has added resources and improved this list.
 
 ## Remote job sites
 
-- [RemoteYeah](https://remoteyeah.com)
-- [RemoteOK](https://remoteok.com)
-- [WellFound](https://wellfound.com)
-- [WorkataStartup](https://workatastartup.com)
-- [JustRemote](https://justremote.co)
-- [Working Nomads](https://workingnomads.com/jobs)
-- [Himalayas](https://himalayas.app)
-- [flexjobs](https://flexjobs.com)
-- [WeWorkRemotely](https://weworkremotely.com)
-- [Crypto Jobs List](https://cryptojoblist.com)
-- [Web3 Jobs](https://web3.career)
-- [Uplers](https://www.uplers.com/)
-- [PowerToFly](https://powertofly.com/jobs/)
 - [Authentic Jobs](https://authenticjobs.com)
-- [Pangian](https://pangian.com)
-- [NoDesk](https://nodesk.co)
-- [EngMgrJobs](https://engmgrjobs.com)
-- [Benture](https://benture.io)
-- [Remote.co](https://remote.co/)
-- [Remotive](https://remotive.com)
-- [DoableFromHome](https://doablefromhome.com) - Remote tech jobs checked for country hiring restrictions. Limited free access; paid full access.
-- [RobotTraining.jobs](https://robottraining.jobs/remote-robot-training-jobs) - Remote robot-training and teleoperation jobs from robotics and AI companies, gathered daily from their own career pages, with posted pay.
-- [Get HN Jobs](https://gethnjobs.com/remote-hacker-news-jobs) - Remote jobs from the monthly Hacker News "Who is hiring?" threads, with stack, role and location filters. Free, no account needed to search.
 - [Aworkado](https://aworkado.co) - Remote-only jobs aggregated daily from company ATS boards (Greenhouse, Lever, Ashby). Free, no account.
-- [Remotejobify](https://remotejobify.app) - Remote tech jobs read daily from companies' own job boards, sorted by the country you live in, each with the line from the listing that proves who can apply. Free, no account.
-- [FreshRemoteRoles](https://freshremoteroles.com) - Fully remote tech and digital jobs from employer and staffing-company career pages, updated daily. No hybrid or onsite roles, and a separate page for jobs open worldwide. Free, no account.
-- [Jobs Every Hour](https://jobseveryhour.com/remote/) - Remote jobs read every hour from employers' own career pages (Greenhouse, Lever, Workday and others), with closed jobs removed. Free, no account.
-- [Remote Roles](https://remoteroles.so) - Remote-only jobs in every field, including software, data, AI, product and security, with pay shown up front. Free, no account.
-- [JobsInCrypto](https://jobsincrypto.net) - 1,000+ manually checked crypto and web3 jobs, plus a talent pool: create an anonymous profile and companies message you first. Free.
-- [Remotified](https://remotified.co) - Remote jobs, tech roles included, that say first whether you can apply from your country, and who says so.
+- [Benture](https://benture.io)
 - [CareerBoom](https://careerboom.ai) - AI job search platform with resume and cover letter builders, job matching, and auto-apply.
+- [Crypto Jobs List](https://cryptojoblist.com)
+- [DoableFromHome](https://doablefromhome.com) - Remote tech jobs checked for country hiring restrictions. Limited free access; paid full access.
+- [EngMgrJobs](https://engmgrjobs.com)
+- [flexjobs](https://flexjobs.com)
+- [FreshRemoteRoles](https://freshremoteroles.com) - Fully remote tech and digital jobs from employer and staffing-company career pages, updated daily. No hybrid or onsite roles, and a separate page for jobs open worldwide. Free, no account.
+- [Get HN Jobs](https://gethnjobs.com/remote-hacker-news-jobs) - Remote jobs from the monthly Hacker News "Who is hiring?" threads, with stack, role and location filters. Free, no account needed to search.
+- [Himalayas](https://himalayas.app)
+- [Jobs Every Hour](https://jobseveryhour.com/remote/) - Remote jobs read every hour from employers' own career pages (Greenhouse, Lever, Workday and others), with closed jobs removed. Free, no account.
+- [JobsInCrypto](https://jobsincrypto.net) - 1,000+ manually checked crypto and web3 jobs, plus a talent pool: create an anonymous profile and companies message you first. Free.
+- [JustRemote](https://justremote.co)
+- [NoDesk](https://nodesk.co)
+- [Pangian](https://pangian.com)
+- [PowerToFly](https://powertofly.com/jobs/)
+- [Remote Roles](https://remoteroles.so) - Remote-only jobs in every field, including software, data, AI, product and security, with pay shown up front. Free, no account.
+- [Remote.co](https://remote.co/)
+- [Remotejobify](https://remotejobify.app) - Remote tech jobs read daily from companies' own job boards, sorted by the country you live in, each with the line from the listing that proves who can apply. Free, no account.
+- [RemoteOK](https://remoteok.com)
+- [RemoteYeah](https://remoteyeah.com)
+- [Remotified](https://remotified.co) - Remote jobs, tech roles included, that say first whether you can apply from your country, and who says so.
+- [Remotive](https://remotive.com)
+- [RobotTraining.jobs](https://robottraining.jobs/remote-robot-training-jobs) - Remote robot-training and teleoperation jobs from robotics and AI companies, gathered daily from their own career pages, with posted pay.
+- [Uplers](https://www.uplers.com/)
+- [Web3 Jobs](https://web3.career)
+- [WellFound](https://wellfound.com)
+- [WeWorkRemotely](https://weworkremotely.com)
+- [WorkataStartup](https://workatastartup.com)
+- [Working Nomads](https://workingnomads.com/jobs)
 
 ## Internship and early career job sites
 
