@@ -142,6 +142,7 @@ Contributors: Thanks to everyone who has added resources and improved this list.
 - [WeWorkRemotely](https://weworkremotely.com)
 - [WorkataStartup](https://workatastartup.com)
 - [Working Nomads](https://workingnomads.com/jobs)
+- [RoleFinder](https://jobsdato.com/jobs/remote) - Remote roles read from employers' own career pages, by role and country, updated every few hours. Free to browse; search needs a free account.
 
 ## Internship and early career job sites
 
