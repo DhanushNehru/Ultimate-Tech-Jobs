@@ -136,13 +136,13 @@ Contributors: Thanks to everyone who has added resources and improved this list.
 - [Remotified](https://remotified.co) - Remote jobs, tech roles included, that say first whether you can apply from your country, and who says so.
 - [Remotive](https://remotive.com)
 - [RobotTraining.jobs](https://robottraining.jobs/remote-robot-training-jobs) - Remote robot-training and teleoperation jobs from robotics and AI companies, gathered daily from their own career pages, with posted pay.
+- [RoleFinder](https://jobsdato.com/jobs/remote) - Remote roles read from employers' own career pages, by role and country, updated every few hours. Free to browse; search needs a free account.
 - [Uplers](https://www.uplers.com/)
 - [Web3 Jobs](https://web3.career)
 - [WellFound](https://wellfound.com)
 - [WeWorkRemotely](https://weworkremotely.com)
 - [WorkataStartup](https://workatastartup.com)
 - [Working Nomads](https://workingnomads.com/jobs)
-- [RoleFinder](https://jobsdato.com/jobs/remote) - Remote roles read from employers' own career pages, by role and country, updated every few hours. Free to browse; search needs a free account.
 
 ## Internship and early career job sites
 
@@ -213,3 +213,4 @@ Contributors: Thanks to everyone who has added resources and improved this list.
 I am **Dhanush N**, the maintainer of this open-source repository. You can connect with me and support or follow my work via [Twitter](https://twitter.com/Dhanush_Nehru) / [Instagram](https://www.instagram.com/dhanush_nehru/) / [Youtube](https://www.youtube.com/@dhanushnehru?sub_confirmation=1) / [Github](https://github.com/DhanushNehru) / [Newsletter](https://dhanushn.substack.com/) / [Discord](https://discord.com/invite/Yn9g6KuWyA).
 
 If you like this repository, support it by giving it a star ⭐. It would mean a lot. Thank you.
+
