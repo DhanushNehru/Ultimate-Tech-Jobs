@@ -143,6 +143,7 @@ Contributors: Thanks to everyone who has added resources and improved this list.
 - [WeWorkRemotely](https://weworkremotely.com)
 - [WorkataStartup](https://workatastartup.com)
 - [Working Nomads](https://workingnomads.com/jobs)
+- [TrueJobs](https://truejobs.co.in/remote-jobs/india/engineering) - Remote software, Linux and cloud roles open to applicants in India.
 
 ## Internship and early career job sites
 
