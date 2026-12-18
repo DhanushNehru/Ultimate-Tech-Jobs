@@ -74,6 +74,7 @@ Contributors: Thanks to everyone who has added resources and improved this list.
 
 - [Authentic Jobs](https://authenticjobs.com)
 - [Career Build](https://www.careerbuilder.com)
+- [CareerBoom](https://careerboom.ai) - AI job search platform with resume and cover letter builders, job matching, and auto-apply.
 - [CutShort](https://www.cutshort.com/)
 - [Cuvette](https://cuvette.tech/)
 - [Developers for hire](https://www.developersforhire.com)
@@ -114,7 +115,6 @@ Contributors: Thanks to everyone who has added resources and improved this list.
 - [Authentic Jobs](https://authenticjobs.com)
 - [Aworkado](https://aworkado.co) - Remote-only jobs aggregated daily from company ATS boards (Greenhouse, Lever, Ashby). Free, no account.
 - [Benture](https://benture.io)
-- [CareerBoom](https://careerboom.ai) - AI job search platform with resume and cover letter builders, job matching, and auto-apply.
 - [Crypto Jobs List](https://cryptojoblist.com)
 - [DoableFromHome](https://doablefromhome.com) - Remote tech jobs checked for country hiring restrictions. Limited free access; paid full access.
 - [EngMgrJobs](https://engmgrjobs.com)
