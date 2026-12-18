@@ -143,7 +143,8 @@ Contributors: Thanks to everyone who has added resources and improved this list.
 - [WeWorkRemotely](https://weworkremotely.com)
 - [WorkataStartup](https://workatastartup.com)
 - [Working Nomads](https://workingnomads.com/jobs)
-
+- [Past24h](https://past24hjobs.com) - Remote-first tech jobs posted in the last 24 hours, linking straight to the employer. Free, with an optional daily email and no account.
+  
 ## Internship and early career job sites
 
 - [Hanzilla Jobs](https://jobs.hanzilla.co/categories/software-engineering/) - Canada-focused student and recent-grad tech roles, including internships, co-ops, new-grad, junior, software engineering, and data/ML jobs.
