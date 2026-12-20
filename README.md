@@ -144,6 +144,7 @@ Contributors: Thanks to everyone who has added resources and improved this list.
 - [WorkataStartup](https://workatastartup.com)
 - [Working Nomads](https://workingnomads.com/jobs)
 - [Past24h](https://past24hjobs.com) - Remote-first tech jobs posted in the last 24 hours, linking straight to the employer. Free, with an optional daily email and no account.
+- [Jobicy](https://jobicy.com) - Remote jobs with salary ranges; free no-key API and MCP server.
   
 ## Internship and early career job sites
 
