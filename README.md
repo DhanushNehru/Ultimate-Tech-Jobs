@@ -146,7 +146,7 @@ Contributors: Thanks to everyone who has added resources and improved this list.
 - [Past24h](https://past24hjobs.com) - Remote-first tech jobs posted in the last 24 hours, linking straight to the employer. Free, with an optional daily email and no account.
 - [Jobicy](https://jobicy.com) - Remote jobs with salary ranges; free no-key API and MCP server.
 - [DeveloperJobs.io](https://developerjobs.io/) - Software developer job board with 2,500+ live openings, remote-only filter, and open quarterly salary reports. Free, no login required.
-  
+- [RemoteAIGig](https://remoteaigig.com) - Curated remote AI-evaluation and expert contract roles for doctors, lawyers, engineers and researchers, with verified hourly pay rates and hiring status. Free to browse.  
 ## Internship and early career job sites
 
 - [Hanzilla Jobs](https://jobs.hanzilla.co/categories/software-engineering/) - Canada-focused student and recent-grad tech roles, including internships, co-ops, new-grad, junior, software engineering, and data/ML jobs.
