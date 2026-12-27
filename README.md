@@ -174,6 +174,7 @@ Contributors: Thanks to everyone who has added resources and improved this list.
 - [Python Job](https://pythonjob.xyz)
 - [Python Jobs](http://python.org/jobs)
 - [Remote Python](https://www.remotepython.com/)
+- [Django Jobs](https://djangojobs.net/jobs) - Job board for Django and Python developers.
 
 ## HTML and CSS job sites
 
