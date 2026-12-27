@@ -7,7 +7,11 @@
   try {
     data = await (await fetch('data.json')).json();
   } catch (e) {
-    list.textContent = 'Could not load the list. See the README on GitHub instead.';
+    list.replaceChildren(
+      'Could not load the list. See the ',
+      el('a', { href: 'https://github.com/DhanushNehru/Ultimate-Tech-Jobs#readme', textContent: 'README on GitHub' }),
+      ' instead.'
+    );
     return;
   }
   let active = location.hash.slice(1) || 'all';
