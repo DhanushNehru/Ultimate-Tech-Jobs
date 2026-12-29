@@ -166,6 +166,7 @@ Contributors: Thanks to everyone who has added resources and improved this list.
 - [Guru](https://guru.com)
 - [Freelancermap](https://freelancermap.com)
 - [chainjobs](https://chainjobs.app/) - Free Web3 and freelance job board with 0% platform commission
+- [AiCodeJobs](https://aicodejobs.com/jobs) - Jobs and freelance projects for people who build with AI tools like Claude Code, Cursor, Codex and n8n. Free for builders.
 
 ## AI leadership job sites
 
