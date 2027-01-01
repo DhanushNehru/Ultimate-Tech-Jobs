@@ -116,6 +116,7 @@ Contributors: Thanks to everyone who has added resources and improved this list.
 - [Aworkado](https://aworkado.co) - Remote-only jobs aggregated daily from company ATS boards (Greenhouse, Lever, Ashby). Free, no account.
 - [Benture](https://benture.io)
 - [CareerBoom](https://careerboom.ai) - AI job search platform with resume and cover letter builders, job matching, and auto-apply.
+- [CloudJobRoles](https://cloudjobroles.com) - Curated remote US cloud, DevOps, SRE and AI-infrastructure jobs with salary ranges; links to official employer applications.
 - [Crypto Jobs List](https://cryptojoblist.com)
 - [DoableFromHome](https://doablefromhome.com) - Remote tech jobs checked for country hiring restrictions. Limited free access; paid full access.
 - [EngMgrJobs](https://engmgrjobs.com)
