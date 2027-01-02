@@ -109,6 +109,7 @@ Contributors: Thanks to everyone who has added resources and improved this list.
 - [EuroJobs.ai](https://eurojobs.ai) - IT jobs in the EU, UK and Switzerland read hourly from employers' own job boards, with visa sponsorship, relocation and remote filters. Free to search.
 - [OpenRadar](https://openradar.fun) - Free aggregated feed of tech vacancies and freelance gigs collected from Telegram channels and 80+ ATS job boards (Greenhouse, Lever, Ashby, Workday), deduplicated and live; public REST API, RSS and MCP, no account needed.
 - [Otto Sensei](https://www.ottosensei.com/) - Job search over about 1.8 million open jobs, software, IT and data roles included, read daily from company career sites and public job feeds. A free account opens whole posts; apply links are in the paid plan.
+- [Visa Sponsorship Jobs](https://listapal.pages.dev/visa-sponsorship-jobs) - Open jobs whose ad says the company sponsors a visa, read daily from employers' own career pages. Free, no account.
 
 ## Remote job sites
 
